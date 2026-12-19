@@ -96,6 +96,14 @@ const furtherqualifications = [
     link: "https://lensacademy.org/certificate/AT5072z8mvLL6eyPE07fwg",
     cardname: "lens-academy-logo"
     },
+    {
+    id: 6,
+    image: lensAcademyLogo,
+    title: "Compute Verification 1",
+    description: "Lens Academy - Expert Tier",
+    link: "https://lensacademy.org/certificate/1dBf8aUf1FPMp_Z-7V_kUQ",
+    cardname: "lens-academy-logo"
+    },
     
 ];
 

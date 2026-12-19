@@ -42,8 +42,8 @@ function App() {
 
         </main>
 
-        <footer className={"no-ai-footnote"}>
-        All text on this website is not AI-generated. <button className="credits-link" onClick={() => goTo("/credits")}>Credits.</button>
+        <footer className="credits-footer">
+          <button className="credits-link" onClick={() => goTo("/credits")}>Credits.</button>
         </footer>
 
       </div>    
